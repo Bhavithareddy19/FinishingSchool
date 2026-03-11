@@ -1,2 +1,3 @@
 nuumpy
 scikit-learn
+pytest
